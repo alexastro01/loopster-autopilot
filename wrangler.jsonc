@@ -1,0 +1,27 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "loopster-autopilot",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "loopster-autopilot-db",
+      "database_id": "36488727-4a14-4bb5-ae1f-f277a2833148"
+    }
+  ],
+  "vars": {
+    "APP_NAME": "Loopster Autopilot",
+    "EMAIL_MODE": "staged"
+  }
+}
